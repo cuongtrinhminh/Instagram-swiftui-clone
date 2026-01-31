@@ -8,11 +8,40 @@
 import SwiftUI
 
 struct CurrentUserProfileView: View {
+    
+    let user: User
+    
+    var posts : [Post] {
+        return Post.MOCK_POSTS.filter { $0.user?.username == user.username
+        }
+    }
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        NavigationStack {
+            ScrollView {
+                // Header
+                ProfileHeaderView(user: user)
+                    
+                // post grid view
+                PostGridView(posts: posts)
+                    
+            }
+            .navigationTitle("Profile")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        
+                    } label: {
+                        Image(systemName: "line.3.horizontal")
+                            .foregroundColor(.black)
+                    }
+                }
+            }
+        }
     }
 }
 
 #Preview {
-    CurrentUserProfileView()
+    CurrentUserProfileView(user: User.MOCK_USER.first!)
 }
