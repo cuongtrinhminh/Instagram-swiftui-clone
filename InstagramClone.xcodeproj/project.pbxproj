@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		C55212282F325A72003B1706 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = C55212272F325A72003B1706 /* Kingfisher */; };
+		C5701D452F2FDA210095CA9F /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = C5701D442F2FDA210095CA9F /* FirebaseDatabase */; };
+		C5C93D4C2F2E64D800CA5F36 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = C5C93D4B2F2E64D800CA5F36 /* FirebaseAuth */; };
+		C5C93D4E2F2E64E200CA5F36 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = C5C93D4D2F2E64E200CA5F36 /* FirebaseFirestore */; };
+		C5C93D502F2E650900CA5F36 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = C5C93D4F2F2E650900CA5F36 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		C56C6C322F2BA6F5001E2170 /* InstagramClone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InstagramClone.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +31,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C5C93D4C2F2E64D800CA5F36 /* FirebaseAuth in Frameworks */,
+				C5C93D4E2F2E64E200CA5F36 /* FirebaseFirestore in Frameworks */,
+				C5701D452F2FDA210095CA9F /* FirebaseDatabase in Frameworks */,
+				C5C93D502F2E650900CA5F36 /* FirebaseStorage in Frameworks */,
+				C55212282F325A72003B1706 /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +46,7 @@
 			isa = PBXGroup;
 			children = (
 				C56C6C342F2BA6F5001E2170 /* InstagramClone */,
+				C5C93D4A2F2E64D800CA5F36 /* Frameworks */,
 				C56C6C332F2BA6F5001E2170 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +57,13 @@
 				C56C6C322F2BA6F5001E2170 /* InstagramClone.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		C5C93D4A2F2E64D800CA5F36 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +86,11 @@
 			);
 			name = InstagramClone;
 			packageProductDependencies = (
+				C5C93D4B2F2E64D800CA5F36 /* FirebaseAuth */,
+				C5C93D4D2F2E64E200CA5F36 /* FirebaseFirestore */,
+				C5C93D4F2F2E650900CA5F36 /* FirebaseStorage */,
+				C5701D442F2FDA210095CA9F /* FirebaseDatabase */,
+				C55212272F325A72003B1706 /* Kingfisher */,
 			);
 			productName = InstagramClone;
 			productReference = C56C6C322F2BA6F5001E2170 /* InstagramClone.app */;
@@ -94,6 +120,10 @@
 			);
 			mainGroup = C56C6C292F2BA6F5001E2170;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C5C93D492F2E639000CA5F36 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				C55212262F325A72003B1706 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C56C6C332F2BA6F5001E2170 /* Products */;
 			projectDirPath = "";
@@ -269,7 +299,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.7;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = cuongtrinh.personal.InstagramClone;
+				PRODUCT_BUNDLE_IDENTIFIER = cuongtrinh.InstagramTutorial;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -314,7 +344,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.7;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = cuongtrinh.personal.InstagramClone;
+				PRODUCT_BUNDLE_IDENTIFIER = cuongtrinh.InstagramTutorial;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -353,6 +383,53 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C55212262F325A72003B1706 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.6.2;
+			};
+		};
+		C5C93D492F2E639000CA5F36 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C55212272F325A72003B1706 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C55212262F325A72003B1706 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		C5701D442F2FDA210095CA9F /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C5C93D492F2E639000CA5F36 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		C5C93D4B2F2E64D800CA5F36 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C5C93D492F2E639000CA5F36 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		C5C93D4D2F2E64E200CA5F36 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C5C93D492F2E639000CA5F36 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		C5C93D4F2F2E650900CA5F36 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C5C93D492F2E639000CA5F36 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = C56C6C2A2F2BA6F5001E2170 /* Project object */;
 }
